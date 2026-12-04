@@ -54,7 +54,7 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 ### Recent Work & Preprints
 
 **[35]** **Z. Dong** and S. Zhao,
-*Large  values of Dirichlet $L$-functions and their derivatives*,
+*Large  values of Dirichlet L-functions and their derivatives*,
 [arXiv:]() 
 
 **[34]** **Z. Dong**, S. Zhao and G.-L. Zhou,
