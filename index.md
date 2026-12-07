@@ -55,11 +55,11 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 **[35]** **Z. Dong** and S. Zhao,
 *Large  values of Dirichlet L-functions and their derivatives*,
-[arXiv:]() 
+[arXiv:2612.07569](https://arxiv.org/abs/2612.07569) 
 
 **[34]** **Z. Dong**, S. Zhao and G.-L. Zhou,
 *Large values of short and long character sums at prescribed endpoints*,
-[arXiv:]() 
+[arXiv:2612.07525](https://arxiv.org/abs/2612.07525) 
 
 **[33]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
 *High moments of character sums and zeta sums with multiplicative weights*,
