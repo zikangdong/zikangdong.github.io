@@ -53,6 +53,10 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 ### Recent Work & Preprints
 
+**[36]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+*Distribution of large character sums*,
+[arXiv:2612.11338](https://arxiv.org/abs/2612.11338) 
+
 **[35]** **Z. Dong** and S. Zhao,
 *Large  values of Dirichlet L-functions and their derivatives*,
 [arXiv:2612.07569](https://arxiv.org/abs/2612.07569) 
