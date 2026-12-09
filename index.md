@@ -53,6 +53,10 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 ### Recent Work & Preprints
 
+**[37]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+*Moments of orders 2 to 4 for character sums and zeta sums*,
+[arXiv:2612.12677](https://arxiv.org/abs/2612.12677) 
+
 **[36]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
 *Distribution of large character sums*,
 [arXiv:2612.11338](https://arxiv.org/abs/2612.11338) 
