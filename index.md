@@ -53,165 +53,183 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 ### Recent Work & Preprints
 
-**[38]** **Z. Dong**, S. Zhao and G.-L. Zhou,
+**[42]** Z. Dong and R. Wang, 
+*Note on distribution of L(1,χ_d)*
+[arXiv:2612.28820](https://arxiv.org/abs/2612.28820) 
+
+**[41]** Z. Dong and R. Wang, 
+*Explicit bounds for odd order character sums*,
+[arXiv:2612.28150](https://arxiv.org/abs/2612.28150) 
+
+
+**[40]** Z. Dong, Q. Yang, S. Zhao and G.-L. Zhou,
+*Small values of zeta and L-functions for 1/2<σ≤1*,
+[arXiv:2612.28127](https://arxiv.org/abs/2612.28127) 
+
+
+**[39]** Z. Dong, W. Wang, H. Zhang and S. Zhao, 
+*Small nonzero central values of Dirichlet L-functions*,
+[arXiv:2612.27895](https://arxiv.org/abs/2612.27895) 
+
+**[38]** Z. Dong, , S. Zhao and G.-L. Zhou,
 *Distribution of large zeta sums*,
 [arXiv:2612.18715](https://arxiv.org/abs/2612.18715) 
 
-**[37]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[37]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *Moments of orders 2 to 4 for character sums and zeta sums*,
 [arXiv:2612.12677](https://arxiv.org/abs/2612.12677) 
 
-**[36]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[36]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *Distribution of large character sums*,
 [arXiv:2612.11338](https://arxiv.org/abs/2612.11338) 
 
-**[35]** **Z. Dong** and S. Zhao,
+**[35]** Z. Dong,  and S. Zhao,
 *Large  values of Dirichlet L-functions and their derivatives*,
 [arXiv:2612.07569](https://arxiv.org/abs/2612.07569) 
 
-**[34]** **Z. Dong**, S. Zhao and G.-L. Zhou,
+**[34]** Z. Dong, , S. Zhao and G.-L. Zhou,
 *Large values of short and long character sums at prescribed endpoints*,
 [arXiv:2612.07525](https://arxiv.org/abs/2612.07525) 
 
-**[33]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[33]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *High moments of character sums and zeta sums with multiplicative weights*,
  [arXiv:2612.04883](https://arxiv.org/abs/2612.04883) 
 
-**[32]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[32]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *Large values of quadratic Dirichlet L-functions at bounded height*,
 [arXiv:2611.38706](https://arxiv.org/abs/2611.38706) 
 
-**[31]**  **Z. Dong** and H. Li,
+**[31]**  Z. Dong,  and H. Li,
 *Small central L-values of prime quadratic twists of elliptic curves under the Generalized Riemann Hypothesis*,
 [arXiv:2611.38650](https://arxiv.org/abs/2611.38650) 
 
-**[30]** **Z. Dong**, S. Zhao and G.-L. Zhou,
+**[30]** Z. Dong, , S. Zhao and G.-L. Zhou,
 *Smooth approximations to character sums and zeta sums*,
 [arXiv:2611.11389](https://arxiv.org/abs/2611.11389) 
 
-**[29]** **Z. Dong**, S. Zhao, Q. Yang and G.-L. Zhou,
+**[29]** Z. Dong, , S. Zhao, Q. Yang and G.-L. Zhou,
 *Extreme values of derivatives of Dedekind zeta functions on the 1-line*,
 [arXiv:2611.02675](https://arxiv.org/abs/2611.02675) 
 
-**[28]**  **Z. Dong**, R. Wang, W. Wang, H. Zhang and S. Zhao,
+**[28]**  Z. Dong, , R. Wang, W. Wang, H. Zhang and S. Zhao,
 *Large values of derivatives of quadratic Dirichlet L-functions*,
 [arXiv:2610.24958](https://arxiv.org/pdf/2610.24958) 
 
-**[27]** **Z. Dong**, Q. Yang and S. Zhao,
+**[27]** Z. Dong, , Q. Yang and S. Zhao,
 *Extreme values of Dirichlet L-functions on the critical line with a growing prime modulus*,
 [arXiv:2610.02709](https://arxiv.org/pdf/2610.02709)
 
-**[26]** **Z. Dong** and L. Liu,
+**[26]** Z. Dong,  and L. Liu,
 *Extreme values of quadratic Hecke L-functions*,
 [arXiv:2609.16807](https://arxiv.org/pdf/2609.16807).
 
-**[25]** **Z. Dong**, R. Wang, W. Wang and H. Zhang,
+**[25]** Z. Dong, , R. Wang, W. Wang and H. Zhang,
 *Large zeta sums and zeros of the Riemann zeta function*,
 [arXiv:2608.31060](https://arxiv.org/pdf/2608.31060).
 
-**[24]** **Z. Dong**, R. Wang, W. Wang, H. Zhang and S. Zhao,
+**[24]** Z. Dong, , R. Wang, W. Wang, H. Zhang and S. Zhao,
 *Large values of quadratic character sums*,
 [arXiv:2608.15773](https://arxiv.org/pdf/2608.15773). 
 
-**[23]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[23]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *Extreme values of quadratic Dirichlet L-functions with prime-related moduli*,
 [arXiv:2607.25403](https://arxiv.org/abs/2607.25403).
 
-**[22]** **Z. Dong**, W. Wang, H. Zhang and S. Zhao,
+**[22]** Z. Dong, , W. Wang, H. Zhang and S. Zhao,
 *Extreme values of quadratic Dirichlet L-functions*,
 [arXiv:2607.20408](https://arxiv.org/abs/2607.20408).
 
-**[21]** **Z. Dong** and H. Li,
+**[21]** Z. Dong,  and H. Li,
 *Large values of logarithmic derivatives of quadratic Dirichlet L-functions*,
 [arXiv:2603.21256](https://arxiv.org/abs/2603.21256).
 
-**[20]** **Z. Dong** and T. Komatsu,
+**[20]** Z. Dong,  and T. Komatsu,
 *Finite q-multiple harmonic sums on 2-…-2,1-…-1 indices*,
 [arXiv:2601.21395](https://arxiv.org/abs/2601.21395).
 
-**[19]** **Z. Dong**, R. Wang, W. Wang and H. Zhang,
+**[19]** Z. Dong, , R. Wang, W. Wang and H. Zhang,
 *Large values of quadratic character sums revisited*,
 [arXiv:2512.24147](https://arxiv.org/abs/2512.24147).
 
-**[18]** **Z. Dong**, Y. Song, R. Wang and S. Zhao,
+**[18]** Z. Dong, , Y. Song, R. Wang and S. Zhao,
 *Note on large quadratic character sums*,
 [arXiv:2510.09005](https://arxiv.org/abs/2510.09005).
 
-**[17]** **Z. Dong**, Y. Song, W. Wang, H. Zhang and S. Zhao,
+**[17]** Z. Dong, , Y. Song, W. Wang, H. Zhang and S. Zhao,
 *Large quadratic character sums with multiplicative coefficients*,
 [arXiv:2509.20192](https://arxiv.org/abs/2509.20192).
 
-**[16]** **Z. Dong**, Y. Song, W. Wang, H. Zhang and S. Zhao,
+**[16]** Z. Dong, , Y. Song, W. Wang, H. Zhang and S. Zhao,
 *Large values of Dirichlet polynomials with multiplicative coefficients*,
 [arXiv:2509.09771](https://arxiv.org/abs/2509.09771).
 
-**[15]** **Z. Dong**, Y. Song, W. Wang, H. Zhang and S. Zhao,
+**[15]** Z. Dong, , Y. Song, W. Wang, H. Zhang and S. Zhao,
 *Large character sums with multiplicative coefficients*,
 [arXiv:2509.09649](https://arxiv.org/abs/2509.09649).
 
-**[14]** **Z. Dong** and Y. Zhang,
+**[14]** Z. Dong,  and Y. Zhang,
 *Large quadratic character sums*,
 [arXiv:2509.07651](https://arxiv.org/abs/2509.07651).
 
-**[13]** **Z. Dong**, Z. Li, Y. Song and S. Zhao,
+**[13]** Z. Dong, , Z. Li, Y. Song and S. Zhao,
 *Quadratic character sums with multiplicative coefficients*,
 [arXiv:2508.16967](https://arxiv.org/abs/2508.16967).
 
-**[12]** **Z. Dong**, Z. Li, Y. Song and S. Zhao,
+**[12]** Z. Dong, , Z. Li, Y. Song and S. Zhao,
 *Large values of quadratic Dirichlet L-functions near the central point*,
 [arXiv:2508.12205](https://arxiv.org/abs/2508.12205).
 
-**[11]** **Z. Dong**, Z. Li, Y. Song and S. Zhao,
+**[11]** Z. Dong, , Z. Li, Y. Song and S. Zhao,
 *Large values of character sums with multiplicative coefficients*,
 [arXiv:2508.09750](https://arxiv.org/abs/2508.09750).
 
-**[10]** **Z. Dong**, W. Wang and H. Zhang,
+**[10]** Z. Dong, , W. Wang and H. Zhang,
 *Lower bounds for high moments of zeta sums*,
 [arXiv:2506.09334](https://arxiv.org/abs/2506.09334).
 
-**[6]** **Z. Dong**, W. Wang and H. Zhang,
+**[6]** Z. Dong, , W. Wang and H. Zhang,
 *Structure of large quadratic character sums*,
 [arXiv:2306.06355](https://arxiv.org/abs/2306.06355).
 *Submitted.*
 
-**[4]** **Z. Dong** and B. Wei,
-*On large values of (\zeta(\sigma+it))*,
+**[4]** Z. Dong,  and B. Wei,
+*On large values of ζ(σ+it)*,
 [arXiv:2110.04278](https://arxiv.org/abs/2110.04278).
 *Submitted.*
 
 ### Published Papers
 
-**[9]** **Z. Dong**, W. Wang and H. Zhang,
+**[9]** Z. Dong, , W. Wang and H. Zhang,
 *Almost meromorphic modular forms and their associated L-functions*,
 **Advances in Mathematics 486** (2026), 1–49.
 [DOI](https://doi.org/10.1016/j.aim.2025.110745)
 
-**[8]** **Z. Dong**, Y. Song, W. Wang and H. Zhang,
+**[8]** Z. Dong, , Y. Song, W. Wang and H. Zhang,
 *On derivatives of zeta and L-functions*,
 **The Ramanujan Journal 66**(5) (2025), 1–16.
 [Journal](https://link.springer.com/article/10.1007/s11139-024-00963-x)
 
-**[7]** **Z. Dong**, W. Wang and H. Zhang,
+**[7]** Z. Dong, , W. Wang and H. Zhang,
 *Large zeta sums*,
 **Periodica Mathematica Hungarica 91**(2) (2025), 388–398.
 [DOI](https://doi.org/10.1007/s10998-025-00658-w)
 
-**[5]** **Z. Dong**,
-*On the distribution of large values of (\zeta(\sigma+it))*,
+**[5]** Z. Dong, ,
+*On the distribution of large values of ζ(σ+it)*,
 **Bulletin of the Malaysian Mathematical Sciences Society 48** (2025), 1–22.
 [Journal](https://link.springer.com/article/10.1007/s40840-025-01955-w)
 
-**[3]** **Z. Dong**,
-*On the distribution of large values of (\zeta(1+it))*,
+**[3]** Z. Dong, ,
+*On the distribution of large values of ζ(1+it)*,
 **Periodica Mathematica Hungarica 87** (2023), 374–393.
 [DOI](https://doi.org/10.1007/s10998-023-00522-9)
 
-**[2]** **Z. Dong** and B. Wei,
-*A note on large values of (\zeta^{(\ell)}(1+it))*,
+**[2]** Z. Dong,  and B. Wei,
+*A note on large values of ζ^(l)(1+it)*,
 **Bulletin of the Australian Mathematical Society 108** (2023), 217–223.
 [DOI](https://doi.org/10.1017/S0004972722001605)
 
-**[1]** **Z. Dong**, W. Wang and H. Zhang,
+**[1]** Z. Dong, , W. Wang and H. Zhang,
 *Distribution of Dirichlet L-functions*,
 **Mathematika 69**(3) (2023), 719–750.
 [DOI](https://doi.org/10.1112/mtk.12205)
