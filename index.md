@@ -53,6 +53,11 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 ### Recent Work & Preprints
 
+
+**[43]** Z. Dong, B. Feng and R. Wang, 
+*On the distribution of L(σ,χ_d) and L(σ,χ_p)*
+[arXiv:2612.34299](https://arxiv.org/abs/2612.34299) 
+
 **[42]** Z. Dong and R. Wang, 
 *Note on distribution of L(1,χ_d)*
 [arXiv:2612.28820](https://arxiv.org/abs/2612.28820) 
