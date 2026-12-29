@@ -54,12 +54,73 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 ### Recent Work & Preprints
 
 
+
+
+**[55]** Z. Dong,
+*A generalized Dickman profile for large cubic character sums*,
+[hexagon:2612.11224v1](https://hexagonmath.org/2612.11224v1) 
+
+
+**[54]** Z. Dong,
+*Large values and joint deviations in the divisor and circle problems*,
+[hexagon:2612.11216v1](https://hexagonmath.org/2612.11216v1) 
+
+
+**[53]** Z. Dong,
+*Sharp logarithmic means and quantitative bounds for character sums*,
+[hexagon:2612.11203v1](https://hexagonmath.org/2612.11203v1) 
+
+
+**[52]** Z. Dong,
+*A positive proportion of zeta gaps below 0.541875 of the mean*,
+[hexagon:2612.11195v1](https://hexagonmath.org/2612.11195v1) 
+
+
+
+**[51]** Z. Dong,
+*The least negative Hecke eigenvalue and prescribed signs at small primes*,
+[hexagon:2612.11189v1](https://hexagonmath.org/2612.11189v1) 
+
+
+**[50]** Z. Dong,
+*Joint universality of the Riemann zeta function with coalescing shift speeds*,
+[hexagon:2612.11083v1](https://hexagonmath.org/2612.11083v1) 
+
+
+**[49]** Z. Dong,
+*Joint Gaussian approximation for logarithms of shifted Dirichlet L-functions on the critical line*,
+[hexagon:2612.11039v1](https://hexagonmath.org/2612.11039v1) 
+
+
+**[48]** Z. Dong,
+*A conditional logloglogk gain for logL(1/2,f) in the weight aspect*,
+[hexagon:2612.11033v1](https://hexagonmath.org/2612.11033v1) 
+
+
+**[47]** Z. Dong,
+*Large and small central values of Dirichlet L-functions of fixed order and prime conductor*,
+[hexagon:2612.11021v1](https://hexagonmath.org/2612.11021v1) 
+
+
+
+**[46]** Z. Dong,
+*Large central values of Dirichlet L-functions for characters of fixed order*,
+[hexagon:2612.11005v1](https://hexagonmath.org/2612.11005v1) 
+
+**[45]** Z. Dong,
+*Two tails of Dirichlet L-functions of fixed order*,
+[hexagon:2612.10297v1](https://hexagonmath.org/2612.10297v1) 
+
+**[44]** Z. Dong, B. Feng and R. Wang, 
+*The limiting distribution of zeta paths*,
+[arXiv:2612.41907](https://arxiv.org/abs/2612.41907) 
+
 **[43]** Z. Dong, B. Feng and R. Wang, 
-*On the distribution of L(σ,χ_d) and L(σ,χ_p)*
+*On the distribution of L(σ,χ_d) and L(σ,χ_p)*,
 [arXiv:2612.34299](https://arxiv.org/abs/2612.34299) 
 
 **[42]** Z. Dong and R. Wang, 
-*Note on distribution of L(1,χ_d)*
+*Note on distribution of L(1,χ_d)*,
 [arXiv:2612.28820](https://arxiv.org/abs/2612.28820) 
 
 **[41]** Z. Dong and R. Wang, 
