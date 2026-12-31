@@ -54,6 +54,19 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 ### Recent Work & Preprints
 
 
+**[58]** Z. Dong and S. Zhao, 
+*Large values of the Riemann zeta function at shifted zeros*,
+[hexagon:2612.12354v1](https://hexagonmath.org/2612.12354v1) 
+
+
+**[57]** Z. Dong,  W. Wang, H. Zhang and S. Zhao, 
+*Low moments of long character and zeta sums with multiplicative weights*,
+[hexagon:2612.12349v1](https://hexagonmath.org/2612.12349v1) 
+
+
+**[56]** Z. Dong,
+*Small primes in cosets, subgroup non-residues and bounds for L-functions*,
+[hexagon:2612.12341v1](https://hexagonmath.org/2612.12341v1) 
 
 
 **[55]** Z. Dong,
