@@ -53,6 +53,14 @@ From September 2022 to August 2025, I was a Postdoctoral Researcher at [Tongji U
 
 ### Recent Work & Preprints
 
+**[60]** Z. Dong, Q. Yang, S. Zhao and G.-L. Zhou,
+*On the distribution of ζ(σ+it) and L(σ,χ)*,
+[hexagon:2701.00759v1](https://hexagonmath.org/2701.00759v1) 
+
+**[59]** Z. Dong, R. Wang,  W. Wang and H. Zhang
+*Large multiplicative sums and nearby zeros of Dirichlet series*,
+[hexagon:2612.13400v1](https://hexagonmath.org/2612.13400v1) 
+
 
 **[58]** Z. Dong and S. Zhao, 
 *Large values of the Riemann zeta function at shifted zeros*,
